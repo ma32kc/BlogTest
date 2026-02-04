@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f5f4f0"/>
+  <rect x="80" y="120" width="1040" height="560" rx="40" fill="#2a4b8d"/>
+  <text x="140" y="480" fill="#ffffff" font-size="70" font-family="Georgia, serif">New Posts</text>
+</svg>

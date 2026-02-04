@@ -1,0 +1,10 @@
+{
+  "name": "blogtest-assets",
+  "private": true,
+  "devDependencies": {
+    "sass": "^1.70.0"
+  },
+  "scripts": {
+    "scss:watch": "sass --watch assets/scss:public/assets/css"
+  }
+}

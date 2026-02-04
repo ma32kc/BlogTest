@@ -1,0 +1,14 @@
+{
+  "name": "blogtest/simple-blog",
+  "description": "Simple PHP blog using Smarty and MySQL",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "smarty/smarty": "^4.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

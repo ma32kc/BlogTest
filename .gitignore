@@ -1,0 +1,7 @@
+/vendor/
+/cache/
+/templates_c/
+/.idea/
+*.log
+/public/assets/css/
+/node_modules/
